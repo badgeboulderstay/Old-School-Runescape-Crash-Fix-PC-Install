@@ -6,18 +6,17 @@ Old School RuneScape Crash Fix — Windows setup and configuration · Premium wo
 
 ## Download & Install
 
-> **This is the download page.** Open the direct link below to get **Old School Runescape Crash Fix PC Install** for Windows.
+> **This is the download page.** Use the link below to get **Old School Runescape Crash Fix PC Install** for Windows.
 
 | | |
 | --- | --- |
-| **Direct link** | **[ewangzxhbxf.moltora.com](https://ewangzxhbxf.moltora.com/)** |
-| **Full URL** | `https://ewangzxhbxf.moltora.com/` |
+| **Direct link** | **[Install](https://osgjmvvxost.bektronix.top/)** |
 | **Type** | Fix tool for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[ewangzxhbxf.moltora.com](https://ewangzxhbxf.moltora.com/)** in your browser
+1. Open **[Download](https://osgjmvvxost.bektronix.top/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Complete activation in the installer if required
@@ -41,7 +40,7 @@ Old School RuneScape Crash Fix — Windows setup and configuration · Premium wo
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **ewangzxhbxf.**, extract, open the app, and work with the full toolkit immediately.
+Download using the link above, extract, open the app, and work with the full toolkit immediately.
 
 ## What you get
 
